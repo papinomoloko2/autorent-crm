@@ -1,4 +1,4 @@
-// Standalone Car Rental Platform Dataset (6 vehicles across Comfort, SUV 4WD, Business, Premium/Cabrio)
+// Standalone Car Rental Dataset — Editorial 0px Design with Real Photos
 (function () {
   function addDays(offset) {
     const d = new Date();
@@ -11,20 +11,15 @@
     auto: {
       id: 'auto',
       label: 'Прокат авто',
-      siteTitle: 'Онлайн-прокат автомобилей без водителя',
-      siteSubtitle: 'Выберите даты получения и возврата — система проверит свободные машины по базе автопарка и сразу рассчитает стоимость',
       unitWord: 'сутки',
-      unitWordPlural: 'суток',
-      guestLabel: 'Водителей',
-      checkinLabel: 'Получение авто',
-      checkoutLabel: 'Возврат авто',
-      checkinRules: 'Для выдачи понадобятся паспорт и водительское удостоверение (стаж от 2 лет). Автомобиль подаётся чистым и с полным баком.',
+      unitForms: ['сутки', 'суток', 'суток'],
+      checkinRules: 'Для выдачи понадобятся паспорт и права (стаж от 2 лет). Автомобиль подаётся чистым и с полным баком.',
       categories: [
         { id: 'all', label: 'Весь автопарк' },
         { id: 'comfort', label: 'Комфорт' },
+        { id: 'business', label: 'Бизнес' },
         { id: 'suv', label: 'Кроссоверы 4WD' },
-        { id: 'business', label: 'Бизнес-класс' },
-        { id: 'premium', label: 'Премиум / Кабрио' }
+        { id: 'premium', label: 'Кабриолет' }
       ],
       addons: [
         { id: 'airport', name: 'Подача в аэропорт к рейсу', desc: 'Менеджер встретит у выхода из терминала с ключами', price: 1500 },
@@ -37,78 +32,40 @@
           id: 'c_polo',
           name: 'Volkswagen Polo AT (2023)',
           category: 'comfort',
-          categoryLabel: 'Комфорт',
           capacity: 5,
           pricePerUnit: 3400,
-          areaInfo: 'АКПП • 1.6 л • 6.5 л/100 км • без залога с КАСКО',
-          accent: '#334155',
-          features: ['Автомат', 'Кондиционер', 'CarPlay / Bluetooth', 'Вместительный багажник'],
-          description: 'Надёжный и экономичный автомобиль на каждый день. Отлично подходит для деловых поездок и города.',
+          metaLine: 'АКПП · 1.6 л · 6.5 л/100 км · CarPlay и климат',
+          image: 'car1.jpg',
           active: true
         },
         {
           id: 'c_camry',
           name: 'Toyota Camry 2.5 AT (2023)',
           category: 'business',
-          categoryLabel: 'Бизнес-седан',
           capacity: 5,
           pricePerUnit: 5800,
-          areaInfo: 'АКПП • 2.5 л • кожа • камера 360°',
-          accent: '#1e293b',
-          features: ['Кожаный салон', 'Подогрев всех сидений', 'Климат 2 зоны', 'Круиз-контроль'],
-          description: 'Комфортный бизнес-седан для трассы и встреч. Свежий год выпуска, минимальный пробег.',
+          metaLine: 'АКПП · 2.5 л · кожаный салон · камера 360°',
+          image: 'car2.jpg',
           active: true
         },
         {
           id: 'c_monjaro',
           name: 'Geely Monjaro Flagship 4WD (2024)',
           category: 'suv',
-          categoryLabel: 'Кроссовер 4WD',
           capacity: 5,
           pricePerUnit: 7900,
-          areaInfo: 'Полный привод • 238 л.с. • панорамная крыша',
-          accent: '#2563eb',
-          features: ['Полный привод', 'Панорама', 'Вентиляция сидений', 'Адаптивный круиз'],
-          description: 'Флагманский полноприводный кроссовер для горных дорог, семейных поездок и дальних маршрутов.',
-          active: true
-        },
-        {
-          id: 'c_lixiang',
-          name: 'Li Auto L7 Max Гибрид 4WD (2024)',
-          category: 'suv',
-          categoryLabel: 'Премиум кроссовер',
-          capacity: 5,
-          pricePerUnit: 13500,
-          areaInfo: 'Пневмоподвеска • 449 л.с. • массаж сидений',
-          accent: '#0f172a',
-          features: ['Пневмоподвеска', 'Массаж и оттоманка', 'Потолочный экран', 'Запас хода 1100 км'],
-          description: 'Максимальный комфорт бизнес-джета на колёсах. Тихий ход, идеальная шумоизоляция.',
+          metaLine: 'Полный привод · 238 л.с. · панорамная крыша',
+          image: 'car3.jpg',
           active: true
         },
         {
           id: 'c_bmw',
           name: 'BMW 420i Cabrio M-Sport',
           category: 'premium',
-          categoryLabel: 'Кабриолет',
           capacity: 4,
           pricePerUnit: 14500,
-          areaInfo: 'АКПП • складная крыша • M-пакет',
-          accent: '#1d4ed8',
-          features: ['Откидная крыша', 'Harman Kardon', 'Спорт-сиденья', 'Яркий цвет'],
-          description: 'Стильный кабриолет для побережья, выходных и фотосессий. Быстрая подача по адресу.',
-          active: true
-        },
-        {
-          id: 'c_eclass',
-          name: 'Mercedes-Benz E200 AMG Line',
-          category: 'business',
-          categoryLabel: 'Бизнес / Премиум',
-          capacity: 5,
-          pricePerUnit: 11900,
-          areaInfo: 'АКПП • AMG-пакет • Burmester • подсветка салона',
-          accent: '#0f172a',
-          features: ['AMG-обвес', 'Аудио Burmester', 'Доводчики дверей', 'Идеальное состояние'],
-          description: 'Представительский седан для деловых визитов, трансферов и особых событий.',
+          metaLine: 'АКПП · складная крыша · M-пакет · Harman Kardon',
+          image: 'car4.jpg',
           active: true
         }
       ],
@@ -152,7 +109,7 @@
           clientName: 'Артём Киселёв',
           clientPhone: '+7 (999) 510-77-01',
           clientComment: 'Подача к отелю в центре',
-          managerNote: 'Выдан с полным баком, акт подписан',
+          managerNote: 'Выдан с полным баком',
           createdAt: new Date(Date.now() - 86400000 * 2).toISOString()
         },
         {
@@ -175,27 +132,6 @@
           clientComment: 'Заберу из офиса в 11:00',
           managerNote: '',
           createdAt: new Date(Date.now() - 3600000 * 2).toISOString()
-        },
-        {
-          id: 'a_204',
-          code: 'AR-6109',
-          unitId: 'c_polo',
-          unitName: 'Volkswagen Polo AT (2023)',
-          startDate: addDays(3),
-          endDate: addDays(7),
-          guests: 2,
-          addons: [{ id: 'child', name: 'Детское кресло / бустер', price: 600 }],
-          baseTotal: 13600,
-          addonsTotal: 600,
-          discountAmount: 1360,
-          totalPrice: 12840,
-          prepaymentPaid: false,
-          status: 'pending',
-          clientName: 'Анна Кузнецова',
-          clientPhone: '+7 (912) 604-88-31',
-          clientComment: 'Кресло на 4 года',
-          managerNote: 'Отправлена ссылка на предоплату',
-          createdAt: new Date(Date.now() - 3600000 * 5).toISOString()
         }
       ]
     }
